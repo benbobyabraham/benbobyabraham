@@ -23,20 +23,6 @@ I build end-to-end AI solutions — from **data pipelines → model training →
 
 ---
 
-## 📈 Impact at a Glance
-
-| Metric | Result | Where |
-|---|---|---|
-| ⚡ Data throughput | **20M+ events/day** | Victoria's Myki transit system · NTT DATA |
-| 📉 Reporting cycle | **−70%** | Santander · NTT DATA |
-| 🔍 Query performance | **+40%** | Hive & HBase optimization · NTT DATA |
-| 🧠 Model retraining time | **−60%** | Edge SLM platform · UmbrellaAI |
-| 🏎️ Inference latency | **sub-100ms, no GPU** | Edge SLM platform · UmbrellaAI |
-| 🛩️ Incident rerouting | **sub-second** | GARUDA AI · FastFlyrr |
-| 🛡️ Protocol bugs caught pre-mainnet | **2 critical edge cases** | Liquidation simulator · Surge Credit |
-
----
-
 ## 🧠 Core Expertise
 
 - Machine Learning & Deep Learning  
